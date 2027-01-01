@@ -7,6 +7,51 @@ Hellmoon is an original game. Its story, creatures, weapons, pictures, level, so
 
 ![Title screen](screenshots/title.png)
 
+## SIETCH for the ZX Spectrum Next
+
+SIETCH is a new game built on the Hellmoon engine. You descend through abandoned sietch tunnels cut in rock, past sand drifts, ochre and rust walls, water seals and stillsuit racks, under a spice glow. The original Hellmoon tape and disk builds stay in this repository and still build the same way.
+
+The name lives in `sietch/game.json`, so it can be changed in one place. Wall pictures, creatures, weapons, the title screen and the story text live under `sietch/assets` and `sietch/game.json`.
+
+The sky band is a hot desert horizon with twin suns. A sandworm rears up out of the dunes, rises and sinks back into the sand, and opens its maw where Hellmoon opened the moon eye. The worm stays rooted in the sand.
+
+![SIETCH title screen](screenshots/sietch/title.png)
+
+![SIETCH gameplay with the sandworm risen from the dunes](screenshots/sietch/gameplay.png)
+
+![SIETCH gameplay with the sandworm sunk back into the sand](screenshots/sietch/horizon.png)
+
+![SIETCH gameplay](gifs/sietch.gif)
+
+### What the Next version uses
+
+* The CPU runs at 28 MHz.
+* The picture is drawn on Layer 2, 256 by 192 pixels, 256 colours, with a desert palette.
+* Extra RAM holds the Next boot code, the Layer 2 banks and the frame hook.
+* The game counter showed about 50 pictures per second in ZEsarUX in Next mode. The original 128 build is about 26 pictures per second on a 3.5 MHz machine.
+
+### Load it on a real Spectrum Next
+
+1. Copy `sietch.nex` to the SD card.
+2. Open the NextZXOS browser, select `sietch.nex` and press Enter.
+3. Press a key on the title screen.
+
+The same file loads in ZEsarUX with the machine set to ZX Spectrum Next.
+
+### Build SIETCH
+
+You need Python 3, Pillow, NumPy and pasmo.
+
+    python3 sietch/tools/build.py
+
+The build writes `sietch.nex` in the repository root and in `sietch/build`.
+
+To rebuild the original Hellmoon tape and disk, run make in the source folder.
+
+### Credits
+
+Hellmoon and its engine are by slvslvslv, under the MIT licence. SIETCH uses that engine and keeps the same licence. The Next version of SIETCH is by VirtualJames.
+
 ## Download
 
 **[⬇ Download hellmoon.tap](https://github.com/slvslvslv/zx-hellmoon/raw/main/hellmoon.tap)** (version 1.1, 64 KB, one tape for all four machines)

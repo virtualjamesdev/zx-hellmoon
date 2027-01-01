@@ -1,0 +1,69 @@
+{
+  "title": "SIETCH",
+  "subtitle": "A DESERT DESCENT",
+  "version": "0.1",
+  "credits": "HELLMOON ENGINE BY SLVSLVSLV",
+  "next_credit": "NEXT VERSION BY VIRTUALJAMES",
+  "messages": [
+    "",
+    "DEMO PRESS A KEY",
+    "MAULA DARTS",
+    "LAS CELLS",
+    "THUMPER CHARGES",
+    "SPICE VIALS",
+    "WATER OF LIFE",
+    "THE SIETCH SEAL",
+    "THE DOOR IS SEALED",
+    "THE CRYSKNIFE",
+    "THE MAULA PISTOL",
+    "THE LASGUN",
+    "THE FLECHETTE GUN",
+    "THE THUMPER",
+    "THE STATIC BURNER"
+  ],
+  "endings": {
+    "dead": ["THE DESERT KEEPS YOU", "SPACE TRY AGAIN"],
+    "won": ["YOU LEAVE THE SIETCH", "SPACE PLAY AGAIN"]
+  },
+  "rooms": {
+    "court": "gateyard",
+    "terrace": "slope",
+    "ledge": "sill",
+    "crypt": "drift",
+    "aisle": "gallery",
+    "nave": "hall",
+    "step": "stair",
+    "landing": "landing",
+    "gallery": "highwalk",
+    "catacomb": "deepwell",
+    "cloister": "sealwalk",
+    "chapel": "cistern",
+    "gate": "door"
+  },
+  "room_textures": {
+    "gateyard": "tile",
+    "slope": "tile",
+    "sill": "tile",
+    "drift": "brick",
+    "gallery": "glass",
+    "hall": "glass",
+    "stair": "tile",
+    "landing": "tile",
+    "highwalk": "tile",
+    "deepwell": "roots",
+    "sealwalk": "brick",
+    "cistern": "tile",
+    "door": "glass"
+  },
+  "step_texture": "roots",
+  "title_lines": [
+    "THE SAND IS WAKING",
+    "PRESS A KEY TO DESCEND",
+    "THE WORM HAS OPENED",
+    "MOVE QAOP AND ZX",
+    "FIRE SPACE  ARMS ENTER",
+    "MUSIC M",
+    "A SIETCH LEFT TO THE DARK",
+    "HELLMOON ENGINE BY SLVSLVSLV"
+  ]
+}
